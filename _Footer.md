@@ -1,0 +1,1 @@
+LPC of the speech signal is done for voiced signal, along with addition of hissing and popping sounds for (unvoiced sounds such as sibilants and plosives). So if wav file is not voiced signal then LPC analysis cannot be done because of ill-condition matrix.
